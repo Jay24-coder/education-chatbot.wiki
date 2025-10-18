@@ -1,4 +1,4 @@
-# Plan As on 18th October 2025
+# Plan As of 18th October 2025
 
 ## Features:
 1. Syllabus Queries
