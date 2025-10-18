@@ -1,6 +1,6 @@
-Plan As on 18th October
+# Plan As on 18th October 2025
 
-# Features:
+## Features:
 1. Syllabus Queries
 2. Adminstration queries
 3. Exams
@@ -15,7 +15,7 @@ Plan As on 18th October
 
 ---
 
-# Approach:
+## Approach:
 1. Decide the agents to involve.
 2. Tools to be given to each of the agents.
 3. Write down the functionalities to provide.
